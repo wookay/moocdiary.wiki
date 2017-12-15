@@ -1,0 +1,5 @@
+- Instructor: Prof. Gilbert Strang
+- MIT Course Number: 18.06
+- As Taught In: Spring 2010
+- Level: Undergraduate
+- https://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/
